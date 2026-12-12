@@ -19,7 +19,7 @@ WFSOptionsGUI {
 
 	*newOrCurrent {
 		if( current.notNil && { current.composite.isClosed.not } ) {
-			current.composite.getParents.last.findWindow.front;
+			current.composite.getParents.last.findWindow.uFront;
 			^current;
 		} {
 			^this.new;

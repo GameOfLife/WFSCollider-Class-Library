@@ -751,7 +751,7 @@ WFSLib {
 				UMenuBarIDE.add("WFS", \separator, "View" );
 
 				UMenuBarIDE.add("WFSCollider Servers", {
-					ULib.window !? _.front ?? { ULib.serversWindow( "WFSCollider Servers" ) };
+					ULib.window !? _.uFront ?? { ULib.serversWindow( "WFSCollider Servers" ) };
 				}, "View");
 
 				UMenuBarIDE.add("WFS Position tracker", {
